@@ -1,0 +1,41 @@
+{
+  "name": "daemon-downloads",
+  "version": "1.0.0",
+  "description": "Daemon local en Node.js para organizar automáticamente la carpeta Descargas en Windows 11.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "os": [
+    "win32"
+  ],
+  "keywords": [
+    "windows",
+    "downloads",
+    "organizer",
+    "daemon",
+    "automation",
+    "chokidar"
+  ],
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "organize-now": "node src/cli.js organize",
+    "undo": "node src/cli.js undo",
+    "history": "node src/cli.js history",
+    "clean-ttl": "node src/cli.js clean-ttl",
+    "test": "node --test test/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage test/*.test.js",
+    "verify": "npm run test:coverage"
+  },
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "exifr": "^7.1.3",
+    "music-metadata": "^13.0.5",
+    "sharp": "^0.35.6",
+    "unpdf": "^2.2.3",
+    "zod": "^3.24.0"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+logs/*
+!logs/.gitkeep
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
