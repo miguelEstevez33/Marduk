@@ -1,6 +1,6 @@
 # Marduk
 
-![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)
+![Node.js >= 22](https://img.shields.io/badge/node-%3E%3D22.0.0-brightgreen)
 ![Platform Windows](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6)
 ![License MIT](https://img.shields.io/badge/license-MIT-blue)
 
@@ -73,7 +73,7 @@ flowchart TD
 ## Requisitos e instalación
 
 - **Sistema operativo**: Windows 11 (o Windows 10 con PowerShell 5.1+ y .NET Framework 4.x).
-- **Runtime**: Node.js `>= 20.0.0`.
+- **Runtime**: Node.js `>= 22.0.0`.
 
 1. Clonar el repositorio e instalar dependencias:
    ```powershell

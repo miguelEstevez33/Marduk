@@ -5,7 +5,7 @@
 ## Requisitos del entorno
 
 - **Windows 10 / 11** (los módulos de bandeja, notificaciones Toast y papelera usan APIs nativas de Windows).
-- **Node.js `>= 20.0.0`** (`npm ci` para instalar dependencias).
+- **Node.js `>= 22.0.0`** (`npm ci` para instalar dependencias).
 
 ## Cómo ejecutar pruebas
 
