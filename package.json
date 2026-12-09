@@ -1,7 +1,7 @@
 {
-  "name": "daemon-downloads",
+  "name": "marduk",
   "version": "1.0.0",
-  "description": "Daemon local en Node.js para organizar automáticamente la carpeta Descargas en Windows 11.",
+  "description": "Marduk — Daemon local en Node.js para organizar automáticamente la carpeta Descargas en Windows 11.",
   "license": "MIT",
   "type": "module",
   "private": true,

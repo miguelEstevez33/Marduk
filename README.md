@@ -1,4 +1,4 @@
-# Daemon Organizador de Descargas (Windows 11)
+# Marduk
 
 ![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)
 ![Platform Windows](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6)
@@ -66,7 +66,7 @@ flowchart TD
 - `src/pathUtils.js` y `src/errors.js` — Validación segura de rutas y jerarquía de errores tipados.
 - `scripts/tray-icon.ps1` y `assets/tray-*.ico` — Ícono de bandeja nativo Win32 (`ContextMenu`) con lector asíncrono no bloqueante.
 - `scripts/launch-silent.vbs` — Lanzador oculto (`wscript.exe`) sin ventana de consola.
-- `INSTALAR_SERVICIO.ps1` / `DESINSTALAR_SERVICIO.ps1` — Registro y eliminación de la tarea programada `DaemonDownloadsOrganizer`.
+- `INSTALAR_SERVICIO.ps1` / `DESINSTALAR_SERVICIO.ps1` — Registro y eliminación de la tarea programada `Marduk`.
 
 ---
 
@@ -181,9 +181,9 @@ npm run clean-ttl -- --dry-run
   ```
 - **Estado / detener / iniciar tarea programada**:
   ```powershell
-  Get-ScheduledTask -TaskName DaemonDownloadsOrganizer
-  Stop-ScheduledTask -TaskName DaemonDownloadsOrganizer
-  Start-ScheduledTask -TaskName DaemonDownloadsOrganizer
+  Get-ScheduledTask -TaskName Marduk
+  Stop-ScheduledTask -TaskName Marduk
+  Start-ScheduledTask -TaskName Marduk
   ```
 - **Desinstalar por completo** (detiene Node, el host de bandeja y elimina la tarea):
   ```powershell

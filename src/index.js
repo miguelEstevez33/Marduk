@@ -330,7 +330,7 @@ async function main() {
   trayManager?.start()
   await refreshTrayState(downloadWatcher.isPaused())
 
-  await logger.info('Daemon de descargas activo', {
+  await logger.info('Marduk activo', {
     pid: process.pid,
     reglas: currentConfig.rules.length,
     carpetas: currentConfig.watchDirs.length

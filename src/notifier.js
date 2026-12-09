@@ -164,7 +164,7 @@ export function createNotifier(deps) {
 
     const prefix = fileName ? `${fileName}: ` : ''
     return dispatchToast({
-      title: 'Error en Organizador de Descargas',
+      title: 'Error en Marduk',
       body: `${prefix}${message}`
     })
   }

@@ -80,7 +80,7 @@ if (Test-Path -LiteralPath $pausedIconPath) {
 
 $notifyIcon = New-Object System.Windows.Forms.NotifyIcon
 $notifyIcon.Icon = $script:activeIcon
-$notifyIcon.Text = 'Organizador de Descargas - Activo'
+$notifyIcon.Text = 'Marduk - Activo'
 $notifyIcon.Visible = $true
 
 $menu = New-Object System.Windows.Forms.ContextMenu
@@ -167,12 +167,12 @@ function Update-TrayState {
         if ($isPaused) {
             $statusItem.Text = 'Estado: Pausado'
             $pauseItem.Text = 'Reanudar vigilancia'
-            $notifyIcon.Text = 'Organizador de Descargas - Pausado'
+            $notifyIcon.Text = 'Marduk - Pausado'
             $notifyIcon.Icon = $script:pausedIcon
         } else {
             $statusItem.Text = 'Estado: Activo'
             $pauseItem.Text = 'Pausar vigilancia'
-            $notifyIcon.Text = 'Organizador de Descargas - Activo'
+            $notifyIcon.Text = 'Marduk - Activo'
             $notifyIcon.Icon = $script:activeIcon
         }
     }

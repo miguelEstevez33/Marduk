@@ -1,6 +1,6 @@
 # Guía de Contribución
 
-¡Gracias por contribuir a **daemon-downloads**!
+¡Gracias por contribuir a **Marduk**!
 
 ## Requisitos del entorno
 

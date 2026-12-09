@@ -1,6 +1,6 @@
 ﻿[CmdletBinding()]
 param(
-    [string]$TaskName = 'DaemonDownloadsOrganizer'
+    [string]$TaskName = 'Marduk'
 )
 
 $ErrorActionPreference = 'Stop'
